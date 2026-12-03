@@ -27,7 +27,7 @@ use core_privacy\local\request\userlist;
  * @license    https://www.gnu.org/copyleft/gpl.html GNU GPL v3 or later
  * @covers     \quizaccess_rproctor\privacy\provider
  */
-final class privacy_provider_test extends \core_privacy\tests\provider_testcase {
+final class provider_test extends \core_privacy\tests\provider_testcase {
     /**
      * The external location (RProctor) and the fields sent to it are declared.
      */
